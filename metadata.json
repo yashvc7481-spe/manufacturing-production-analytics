@@ -1,0 +1,6 @@
+{
+  "name": "Manufacturing Production Analytics",
+  "description": "Executive manufacturing analytics dashboard and backend connecting to MySQL database for production, machine, quality, inventory, and maintenance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
